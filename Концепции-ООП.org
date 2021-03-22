@@ -1,0 +1,8 @@
+* Концепции ООП.
+*** 2021.03.17
+[[https://github.com/alcuritsin/OOP_CPP/blob/master/Intro/main.cpp][repos\Intro\main.cpp]]
+
+ООП основана на трёх основных концепциях.
+ * Инкапсуляция (Encapsulation)
+ * Наследование (Inharitance)
+ * Полиморфизм (Polimorphism)
