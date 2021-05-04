@@ -4,8 +4,9 @@
 
 [book](https://drive.google.com/drive/folders/1wxr2q93yKD3AHFgI5YO_IfLa8rX6gtAc)
 
-###### [Wiki](wiki) ######
-###### [ToDo](ToDo.md) ######
+###### [Code](https://github.com/alcuritsin/OOP_CPP) ######
+###### [Wiki](https://github.com/alcuritsin/OOP_CPP/wiki) ######
+###### [ToDo](https://github.com/alcuritsin/OOP_CPP/wiki/ToDo) ######
 
 ---
 Содержание:

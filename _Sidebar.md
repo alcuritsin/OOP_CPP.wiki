@@ -1,8 +1,8 @@
-﻿# [repos](Repo) #
+﻿###### [Code](https://github.com/alcuritsin/OOP_CPP) ######
 
-# [Конспект](ReadMe.md) #
+###### [Wiki](https://github.com/alcuritsin/OOP_CPP/wiki) ######
 
-# [ToDo](ToDo.md) #
+###### [ToDo](https://github.com/alcuritsin/OOP_CPP/wiki/ToDo) ######
 
 ---
 [Repo]:(https://github.com/alcuritsin/OOP_CPP)

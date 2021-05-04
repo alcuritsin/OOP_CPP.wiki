@@ -1,7 +1,8 @@
 ﻿https://github.com/alcuritsin/OOP_CPP.git
 
-###### [Wiki](wiki)
-###### [ReadMe](ReadMe.md)
+###### [Code](https://github.com/alcuritsin/OOP_CPP) ######
+###### [Wiki](https://github.com/alcuritsin/OOP_CPP/wiki) ######
+###### [ToDo](https://github.com/alcuritsin/OOP_CPP/wiki/ToDo) ######
 
 # TODO:
 - [x] 0. Выучить теорию!

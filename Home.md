@@ -1,4 +1,4 @@
-﻿# [repos](Repo) #
+﻿# [repos](https://github.com/alcuritsin/OOP_CPP) #
 
 # [Конспект](ReadMe.md) #
 
