@@ -741,6 +741,9 @@ Human* group[] =
 };
 ~~~
 
+При заполнении массива, выполняется преобразование дочернего объекта в базовый тип `upcast`.
+
+
 2. Виртуальные методы (Specialisation). 
 
 Виртуальным называется метод, который может быть переопределён в дочернем классе, с учетом его полей.
@@ -772,6 +775,28 @@ void main()
 	}
 }
 ~~~
+
+Преобразование базового объекта в дочерний класс `downcast`.
+
+Downcast выполняет `dynamic_cast` -- преабразует указатель на базовый класс (Human) в указатель на дочерний класс.
+
+~~~c++
+...
+if (typeid(*group[i]) == typeid(Student))
+{
+	cout << *dynamic_cast <Student*>(group[i]);
+}
+if (typeid(*group[i]) == typeid(Teacher))
+{
+	cout << *dynamic_cast <Teacher*>(group[i]);
+}
+	if (typeid(*group[i]) == typeid(Graduate))
+{
+	cout << *dynamic_cast <Graduate*>(group[i]);
+}
+...
+~~~
+
 
 
 
